@@ -3,8 +3,8 @@ Welcome to the numcode wiki! The numcode repository consists of numerical code d
  - Wave dynamics
  - Thermodynamics (introductory)
  - General ODE solvers
- - Linear algebra algorithsm
- - Quantum mechanics
+ - Linear algebra matrix methods
+ - Quantum mechanics (Fermi-Pasta-Ulam-Tsingou problem and the Nonlinear Schroedinger equation)
  - Mechanics of materials, fatigue and failure theories of materials
 
 
